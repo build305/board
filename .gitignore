@@ -1,0 +1,12 @@
+# KiCad / Kelvin temp + backups
+*-backups/
+_autosave-*
+*.lck
+~*
+fp-info-cache
+*.kicad_prl
+
+# Generated outputs (export fresh for each release instead)
+gerbers/
+production/
+*.zip
