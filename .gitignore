@@ -10,3 +10,5 @@ fp-info-cache
 gerbers/
 production/
 *.zip
+
+.history

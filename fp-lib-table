@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "kelvin-parts") (type "KiCad") (uri "${KIPRJMOD}/libs/kelvin-parts.pretty") (options "") (descr "Parts imported or created in Kelvin"))
+)
