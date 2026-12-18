@@ -200,7 +200,7 @@
 		(thermal_bridge_angle 0)
 		(uuid "37ff8598-d719-4342-aa28-537389ed7213")
 	)
-	(pad "5" smd rect
+	(pad "MP" smd rect
 		(at 2.8 1.938)
 		(size 1.2 1.8)
 		(layers "F.Cu" "F.Mask" "F.Paste")
@@ -208,7 +208,7 @@
 		(thermal_bridge_angle 0)
 		(uuid "0cab2f4a-9cb0-40f0-a887-54bea540225c")
 	)
-	(pad "6" smd rect
+	(pad "MP" smd rect
 		(at -2.8 1.9375)
 		(size 1.2 1.8)
 		(layers "F.Cu" "F.Mask" "F.Paste")
