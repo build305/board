@@ -681,7 +681,7 @@
         "uuid": "00000000-0000-0000-0000-000000000000"
       }
     ],
-    "used_designators": "#FLG1-3,#PWR3-32,C1-6,D2-3,J1-2,R1-9,SW1-2,U2-3",
+    "used_designators": "#FLG1-3,#PWR3-36,C1-6,D2-3,J1-4,R1-9,SW1-2,U2-3",
     "variants": []
   },
   "sheets": [],
