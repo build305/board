@@ -1,50 +1,61 @@
-# build305 dev board
+# build305 dev board 
 
-A small ESP32-C6 dev board that every hacker at **build305** (Miami, April 10-11, 2027) takes home.
-About 150 boards, fabrication and assembly sponsored by PCBWay.
+small, beginner friendly dev board that every hacker at build305 will receive & take home
 
-## Features
+![front render](image.png)
+![back render](image-1.png)
 
-- ESP32-C6-WROOM-1-N8 (Wi-Fi 6, BLE 5, 802.15.4)
-- Native USB-C (flash and serial over USB, no bridge chip)
-- AP2112K-3.3 LDO with USBLC6 ESD protection
-- EN (reset) and BOOT buttons
-- WS2812B RGB LED on IO8, power LED
-- Qwiic / STEMMA QT connector (JST-SH 4-pin, I2C)
-- Two 13-pin 2.54 mm headers, 0.9" apart (breadboard friendly), every pin labeled on both sides
-- Back silkscreen: build305 wordmark, QR to the docs, PCBWay logo
+## features 
+- esp32-c6-wroom-1-n8 (wi-fi 6 capable, ble 5, 802.15.4)
+- native usbc — flash and serial over usb with no bridge chip (phew)
+- ap2112k-3.3 LDO and USBLC6-2SC6 ESD protection 
+- EN (reset) and boot buttons 
+- WS2812B RGB LED on IO8 + power led 
+- qwiic / stemma qt connector (jst-sh 4pin, i2c)
+- two 13 pin 2.54mm headers, 0.9" apart for breadboards + every pin labeled 
+- back silkscreen with build305 wordmark, a QR code to docs (currently being built), PCBWay logo (thanks for sponsoring <333)
 
-## Board
+## board details 
 
-- 2 layers, 85 x 38.1 mm, all parts on top
-- Blue solder mask, white silkscreen
-- Antenna end overhangs nothing: keep metal and GND away from the module's antenna area
-- Boot pins are starred on the silkscreen: IO8*, IO9*, IO15*
+- 2 layer board, 85 x 38.1mm 
+- blue solder mask & white silkscreen 
+- boot pins are starred 
 
-## Pinout
+## pinout 
 
 Top row (left to right): GND, IO9, IO18, IO19, IO20, IO21, IO22, IO23, IO15, TX, RX, IO3, IO2
 Bottom row (left to right): 5V, GND, 3V3, EN, IO4, IO5, IO6, IO7, IO0, IO1, IO8, IO10, IO11
 
-(Orientation: USB-C on the right edge, module on the left.)
+USB-C on the right edge, antenna on the left.
 
-## Files
+## schematic 
 
-- `devboard.kicad_sch`, `devboard.kicad_pcb`, `devboard.kicad_pro`: KiCad 10 project (drawn in Kelvin)
-- `libs/`: custom footprints and symbols
-- `bom.csv`: bill of materials with MPNs
-- `docs/`: PCBWay logo assets
+![schematic](image-2.png)
 
-## Fabrication
+## firmware 
 
-Final DRC and exports are done in KiCad 10: Gerbers + drill, BOM, CPL, schematic PDF.
-Order notes: 2 layers, 1.6 mm, blue mask, white silk, turnkey assembly by MPN.
+no custom firmware, running standard esp32-c6 firmware (im too lazy to make some FOR NOW :eyes:)
 
-## Status
+flashing: 
 
-Schematic and routing done, DRC clean, back silkscreen placed.
-Open: RGB LED part (WS2812B needs ~3.5 V data at 5 V supply), header MPN and who solders them, final 3D check, exports.
+1. Plug in USB-C. If the board doesn't show up, hold **BOOT**, tap **EN**, then release BOOT to enter the bootloader.
+2. Install [ESP-IDF](https://docs.espressif.com/projects/esp-idf/en/latest/esp32c6/) or the Arduino ESP32 core, and select **ESP32-C6** as the target.
+3. Build and flash, for example with ESP-IDF:
+   ```
+   idf.py set-target esp32c6
+   idf.py build flash monitor
+   ```
+4. The RGB LED is on **IO8**, so a blink or rainbow test is a quick way to check the board.
 
-## License
+## bill of materials 
 
-TBD
+see [`bom.csv`](bom.csv) , parts are chosen so PCBWay can source by MPN 
+
+## build status 
+
+design only submission (we are too broke for prototypes for now), passes DRC and ERC. will fabricate around january and ill update the repo with pics. 
+
+## credits
+
+fabrication and assembly by [PCBWay](https://www.pcbway.com)
+
