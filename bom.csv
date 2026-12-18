@@ -1,0 +1,19 @@
+Designator,Qty,Value,Footprint,MPN,Manufacturer,Notes
+"C1,C2,C3",3,10uF,C_0805,CL21A106KAYNNNE,Samsung,Bulk caps (VBUS / 3V3)
+"C4,C6",2,0.1uF,C_0603,CC0603KRX7R9BB104,Yageo,Decoupling
+C5,1,1uF,C_0603,CL10A105KB8NNNC,Samsung,LDO cap
+D1,1,Schottky,SOD-123,1N5819HW-7-F,Diodes Inc,VBUS to 5V diode
+D2,1,Red LED,LED_0603,APT1608SURCK,Kingbright,Power LED
+D3,1,WS2812B,PLCC4 5x5,WS2812B,Worldsemi,RGB LED on IO8. MPN TBD - confirm PCBWay can source
+J1,1,USB-C,TYPE-C-31-M-12,TYPE-C-31-M-12,Korean Hroparts (HRO),16-pin USB2.0 receptacle
+J2,1,Qwiic/STEMMA QT,JST-SH 4P SMD,SM04B-SRSS-TB(LF)(SN),JST,I2C connector
+"J3,J4",2,1x13 header,2.54mm THT,TBD (e.g. Wurth 61301311121),TBD,Solder by PCBWay or hackers - undecided
+R1,1,1k,R_0603,RC0603FR-071KL,Yageo,LED resistor
+"R2,R3,R4",3,10k,R_0603,RC0603FR-0710KL,Yageo,Pull-ups (EN / BOOT)
+"R5,R6",2,5.1k,R_0603,RC0603FR-075K1L,Yageo,USB-C CC pull-downs
+"R7,R8",2,4.7k,R_0603,RC0603FR-074K7L,Yageo,I2C pull-ups
+"SW1,SW2",2,Tactile switch,SMD 5.1x5.1,TS-1187A-B-A-B,XKB,EN and BOOT
+U1,1,AP2112K-3.3,SOT-23-5,AP2112K-3.3TRG1,Diodes Inc,3.3V LDO
+U2,1,ESP32-C6-WROOM-1-N8,SMD module,ESP32-C6-WROOM-1-N8,Espressif,LCSC C5366877
+U3,1,USBLC6-2SC6,SOT-23-6,USBLC6-2SC6,ST,USB ESD protection
+FID1-FID3,3,Fiducial,1mm copper / 2mm mask,n/a,n/a,Copper only - not a part. Leave out of BOM upload
