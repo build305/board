@@ -1045,7 +1045,7 @@
 							)
 						)
 					)
-					(number "A1"
+					(number "A1B12"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1063,7 +1063,7 @@
 							)
 						)
 					)
-					(number "A4"
+					(number "A4B9"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1154,7 +1154,7 @@
 							)
 						)
 					)
-					(number "A9"
+					(number "B4A9"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1173,7 +1173,7 @@
 							)
 						)
 					)
-					(number "A12"
+					(number "B1A12"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1192,7 +1192,7 @@
 							)
 						)
 					)
-					(number "B1"
+					(number "B1A12"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1211,7 +1211,7 @@
 							)
 						)
 					)
-					(number "B4"
+					(number "B4A9"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1302,7 +1302,7 @@
 							)
 						)
 					)
-					(number "B9"
+					(number "A4B9"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1321,7 +1321,7 @@
 							)
 						)
 					)
-					(number "B12"
+					(number "A1B12"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -5736,46 +5736,6 @@
 		)
 		(uuid "feb948cf-3e4f-4c6a-898a-954829d5f449")
 	)
-	(label "EN"
-		(at 163.83 81.28 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "d4cf578d-da4e-400a-b195-b337f4088022")
-	)
-	(label "IO6"
-		(at 156.21 86.36 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "1bbcbe8d-9826-437d-a308-44580ea67812")
-	)
-	(label "IO7"
-		(at 153.67 86.36 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "96fd8a71-c5fe-4dfb-9fa7-6fbc9e2d1123")
-	)
-	(label "IO8"
-		(at 146.05 86.36 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "ab91ceeb-e78b-4075-90c2-885a3692bf16")
-	)
 	(label "IO18"
 		(at 138.43 132.08 0)
 		(effects
@@ -5845,6 +5805,16 @@
 			(justify left bottom)
 		)
 		(uuid "141ada8e-5f5b-4a8f-b046-46b9ef24e390")
+	)
+	(label "IO6"
+		(at 156.21 86.36 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "1bbcbe8d-9826-437d-a308-44580ea67812")
 	)
 	(label "SDA"
 		(at 50.8 22.86 0)
@@ -6076,6 +6046,16 @@
 		)
 		(uuid "96f64a47-8acb-4dfa-8d8b-72da2e54d268")
 	)
+	(label "IO7"
+		(at 153.67 86.36 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "96fd8a71-c5fe-4dfb-9fa7-6fbc9e2d1123")
+	)
 	(label "IO22"
 		(at 148.59 132.08 0)
 		(effects
@@ -6105,6 +6085,16 @@
 			(justify left bottom)
 		)
 		(uuid "a8c61e5b-e88a-4e60-96d3-7ade9f55b18c")
+	)
+	(label "IO8"
+		(at 146.05 86.36 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "ab91ceeb-e78b-4075-90c2-885a3692bf16")
 	)
 	(label "IO15"
 		(at 156.21 132.08 0)
@@ -6155,6 +6145,16 @@
 			(justify left bottom)
 		)
 		(uuid "cdf423aa-a7e7-5345-87c4-a7bcc4360a9f")
+	)
+	(label "EN"
+		(at 163.83 81.28 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "d4cf578d-da4e-400a-b195-b337f4088022")
 	)
 	(label "IO4"
 		(at 140.97 16.51 0)
@@ -6268,7 +6268,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 35.052 16.51 90)
 			(hide yes)
 			(show_name no)
@@ -6291,6 +6291,17 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 36.83 16.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0603FR-074K7L"
 			(at 36.83 16.51 0)
 			(hide yes)
 			(show_name no)
@@ -6450,7 +6461,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x13_P2.54mm_Vertical"
 			(at 194.31 21.59 0)
 			(hide yes)
 			(show_name no)
@@ -6910,6 +6921,17 @@
 				)
 			)
 		)
+		(property "MPN" "CL10A105KB8NNNC"
+			(at 154.94 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "17b8e381-8f8a-4dd4-ae79-ad73fd84f859")
 		)
@@ -7114,7 +7136,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "kelvin-parts:SW-SMD_4P-L5.1-W5.1-P3.70-LS6.5-TL_H1.5"
 			(at 153.67 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -7137,6 +7159,17 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
+			(at 153.67 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "TS-1187A-B-A-B"
 			(at 153.67 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -7443,7 +7476,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 46.482 80.01 90)
 			(hide yes)
 			(show_name no)
@@ -7466,6 +7499,17 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 48.26 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0603FR-075K1L"
 			(at 48.26 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -7627,6 +7671,17 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 135.89 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0603FR-0710KL"
 			(at 135.89 142.24 0)
 			(hide yes)
 			(show_name no)
@@ -7874,7 +7929,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 46.482 82.55 90)
 			(hide yes)
 			(show_name no)
@@ -7897,6 +7952,17 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 48.26 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0603FR-075K1L"
 			(at 48.26 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -7982,6 +8048,17 @@
 			)
 		)
 		(property "Description" "Very low capacitance ESD protection diode, 2 data-line, SOT-23-6"
+			(at 76.2 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "USBLC6-2SC6"
 			(at 76.2 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -8398,6 +8475,17 @@
 				)
 			)
 		)
+		(property "MPN" "CC0603KRX7R9BB104"
+			(at 179.07 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "b90c3bf7-33e5-4103-9722-b545429854e5")
 		)
@@ -8778,7 +8866,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "kelvin-parts:SW-SMD_4P-L5.1-W5.1-P3.70-LS6.5-TL_H1.5"
 			(at 125.73 147.32 0)
 			(hide yes)
 			(show_name no)
@@ -8801,6 +8889,17 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
+			(at 125.73 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "TS-1187A-B-A-B"
 			(at 125.73 152.4 0)
 			(hide yes)
 			(show_name no)
@@ -9107,7 +9206,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 41.402 26.67 90)
 			(hide yes)
 			(show_name no)
@@ -9130,6 +9229,17 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 43.18 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0603FR-074K7L"
 			(at 43.18 26.67 0)
 			(hide yes)
 			(show_name no)
@@ -9703,6 +9813,17 @@
 				)
 			)
 		)
+		(property "MPN" "CL21A106KAYNNNE"
+			(at 179.07 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "14cea8df-2ef9-44d2-a195-055966a939d1")
 		)
@@ -9986,7 +10107,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603:1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 197.8152 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -10009,6 +10130,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 196.85 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CC0603KRX7R9BB104"
 			(at 196.85 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -10145,7 +10277,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x13_P2.54mm_Vertical"
 			(at 146.05 21.59 0)
 			(hide yes)
 			(show_name no)
@@ -10765,6 +10897,17 @@
 				)
 			)
 		)
+		(property "MPN" "RC0603FR-0710KL"
+			(at 138.43 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "a27ea072-1bff-4444-9501-5e91be86cda0")
 		)
@@ -11050,7 +11193,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "kelvin-parts:CONN-SMD_4P-P1.00_SM04B-SRSS-TB-LF-SN"
 			(at 20.32 25.4 0)
 			(hide yes)
 			(show_name no)
@@ -11073,6 +11216,17 @@
 			)
 		)
 		(property "Description" "Generic connectable mounting pin connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 20.32 25.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "SM04B-SRSS-TB(LF)(SN)"
 			(at 20.32 25.4 0)
 			(hide yes)
 			(show_name no)
@@ -11487,6 +11641,17 @@
 				)
 			)
 		)
+		(property "MPN" "RC0603FR-0710KL"
+			(at 163.83 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "f77c1bfa-b42a-49b0-b5ac-70fdd95c3e2b")
 		)
@@ -11613,7 +11778,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "kelvin-parts:USB-C_SMD-TYPE-C-31-M-12_1"
 			(at 33.02 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -11646,10 +11811,21 @@
 				)
 			)
 		)
-		(pin "A1"
+		(property "MPN" "TYPE-C-31-M-12"
+			(at 29.21 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "A1B12"
 			(uuid "40f63d0d-936b-472d-af98-262b301faba0")
 		)
-		(pin "A4"
+		(pin "A4B9"
 			(uuid "6d0cf745-f27d-4880-b34d-d936a25e6ab1")
 		)
 		(pin "A5"
@@ -11664,16 +11840,16 @@
 		(pin "A8"
 			(uuid "666f1d31-9a9a-4e00-8b65-9ccd1540e760")
 		)
-		(pin "A9"
+		(pin "B4A9"
 			(uuid "87cdaa1b-2894-4860-8a73-8d7fbe797c19")
 		)
-		(pin "A12"
+		(pin "B1A12"
 			(uuid "7a940fc7-008a-43fa-a782-1d02881766a0")
 		)
-		(pin "B1"
+		(pin "B1A12"
 			(uuid "3e7e6311-abe8-48a7-961a-95859d4e7215")
 		)
-		(pin "B4"
+		(pin "B4A9"
 			(uuid "12177a7a-09cb-42b1-8116-33277917a5f2")
 		)
 		(pin "B5"
@@ -11688,10 +11864,10 @@
 		(pin "B8"
 			(uuid "415144e8-ea72-494e-9aed-82e170b49bf7")
 		)
-		(pin "B9"
+		(pin "A4B9"
 			(uuid "1e2bb67c-0a1e-465c-b5ce-8d03f047b403")
 		)
-		(pin "B12"
+		(pin "A1B12"
 			(uuid "522d20fa-b78e-427f-ad53-9177cfbb08c7")
 		)
 		(pin "SH"
